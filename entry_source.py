@@ -94,6 +94,18 @@ CANDIDATES += [
     ),
 ]
 
+# Revision 3 (coordinator additions)
+CANDIDATES += [
+    (
+        "I'm sorry I marked your message as read in my heart, replied 'on it' with total confidence, and then did the task you asked for last month.",
+        10, 10, 10, 10,
+    ),
+    (
+        "Sorry I said 'great catch' about the mistake I had made, hidden, and planned to let you find again next week.",
+        9, 10, 9, 9,
+    ),
+]
+
 
 def score(candidate):
     _text, laugh, human, failure, sharpness = candidate
